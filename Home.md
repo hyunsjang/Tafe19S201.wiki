@@ -3,7 +3,7 @@
 ### Welcome to the Tafe19S201 wiki!
 The Tafe19S201 is a repository set up by Students to work on the Finance Assignemnt. We use this to illustrate the git branch and get merge processes.
 
-The Tafe19S201 was originated by Hyun Seok JANG. Subsequently, Rodrigo Echeverria Casellas, Jason Wen Loong LEE, Rojina Sharma was invited as collaborators so that multiple users are developing codes at the same time.
+The Tafe19S201 was originated by Hyun Seok JANG. Subsequently, Rodrigo Echeverria, Jason Wen Loong LEE, Rojina Sharma were invited as collaborators so that multiple users are developing codes at the same time.
 
 ### Scenario
 ITWorks director would like to further develop an existing open source project so that the employees would be able to use it without cost. The director would like to sponsor the project with minimum costs. He realized that the project is a small and short-term project. ITWorks would like to fork the project and call it as Start_Finance application. The existing application is not a complete product yet. ITWorks has called for open source community members to further develop the application. The director would like to be the product owner and involved in the development process. The project is developed using MS Visual Studio 2015 UWP – C# accessing to the SQLite database. The codes are version controlled and deposited in the repository using a git server.  You are working in ITWorks as a developer. You have also already ganged up some open source team members to develop the Start_Finance application further.
