@@ -1,4 +1,4 @@
-[[https://https://github.com/hyunsjang/Tafe19S201/blob/master/TAFESA_Banner_Full.PNG]]
+[[https://github.com/hyunsjang/Tafe19S201/blob/master/TAFESA_Banner_Full.PNG]]
 
 ### Welcome to the Tafe19S201 wiki!
 The Tafe19S201 is a repository set up by Students to work on the Finance Assignemnt. We use this to illustrate the git branch and get merge processes.
